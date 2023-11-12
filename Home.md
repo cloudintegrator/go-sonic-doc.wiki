@@ -6,5 +6,5 @@ The **Sonic ESB** makes use of **Go Channels** for communications among the vari
 
 A context (**Sonic Context**) is created when the integration application is created. The context contains all the information (initial and updated) necessary for any component (source, processor) to process individually and independently and make decisions on the processed data.
 
-
+![High Level Design](https://github.com/cloudintegrator/go-sonic-doc/blob/main/sonic-esb.jpeg)
  
